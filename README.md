@@ -40,4 +40,3 @@ git commit -m "Initial commit: Black Hole Simulator - C++ OpenGL project"
 =======
 # black_hole
 Black hole simulation project:
->>>>>>> 36c15dd (Initial commit)
