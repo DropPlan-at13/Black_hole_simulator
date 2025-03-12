@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Black_hole_simulator
 
 cat > README.md <<'EOF'
@@ -36,3 +37,7 @@ git add .
 
 # commit
 git commit -m "Initial commit: Black Hole Simulator - C++ OpenGL project"
+=======
+# black_hole
+Black hole simulation project:
+>>>>>>> 36c15dd (Initial commit)

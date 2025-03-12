@@ -1,0 +1,4 @@
+/home/kishore/Documents/projects/black_hole/build/CMakeFiles/BlackHole2D.dir
+/home/kishore/Documents/projects/black_hole/build/CMakeFiles/BlackHole3D.dir
+/home/kishore/Documents/projects/black_hole/build/CMakeFiles/edit_cache.dir
+/home/kishore/Documents/projects/black_hole/build/CMakeFiles/rebuild_cache.dir
