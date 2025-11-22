@@ -1,22 +1,42 @@
+# optional: remove previous git history (ONLY if you want a fresh start)
+# rm -rf .git
+
+# create recommended .gitignore and README (safe: will overwrite if you run multiple times)
 cat > .gitignore <<'EOF'
-# Build directories
+# Build artifacts
 /build/
 /bin/
 /out/
 
-# CMake files
+# CMake
 CMakeFiles/
 CMakeCache.txt
 cmake_install.cmake
 Makefile
 
-# IDE/editor files
+# Editor
 .vscode/
 .idea/
 *.swp
 *~
 
-# OS files
+# System
 .DS_Store
 Thumbs.db
+EOF
+
+cat > README.md <<'EOF'
+# Black Hole Simulator
+
+C++ OpenGL project demonstrating gravitational lensing and black hole ray-tracing.
+
+## Build (Ubuntu / Debian)
+sudo apt update
+sudo apt install -y build-essential cmake git libglew-dev libglfw3-dev libglm-dev libgl1-mesa-dev
+
+mkdir -p build && cd build
+cmake -S .. -B .
+cmake --build . -- -j$(nproc)
+
+Run the demo from the build folder: e.g. ./black_hole or ./2D_lensing
 EOF
